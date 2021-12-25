@@ -38,7 +38,7 @@ This naturally only works if your Arduino implementation provides the I2S class 
 
 ## Arduino Audio Tools
 
-In order to bring more standardisation across processors I started the [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) project which will support different output methods and microcontroller Architectures.
+In order to bring more standardisation across processors I started the [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) project which will support different output methods (I2S, Analog, PWM) and microcontroller Architectures.
 
 ```
 
