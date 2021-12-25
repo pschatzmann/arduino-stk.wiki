@@ -56,7 +56,7 @@ Clarinette clarinette;
 setup(){
   auto cfg = i2s.defaultConfig()
   cfg.channels = 1;
-  cfg.sample_rate = clarinette.sampleRate();
+  cfg.sample_rate = Stk::sampleRate();
   i2s.begin(cfg);
 }
 
