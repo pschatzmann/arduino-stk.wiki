@@ -14,6 +14,7 @@ The functionality is working on a ESP32: I used a Node MCU ESP32 Development Boa
 Make sure that you have the latest versions of following libraries installed
 - [Arduino-STK](https://github.com/pschatzmann/Arduino-STK.git)
 - [ESP32-A2DP](https://github.com/pschatzmann/ESP32-A2DP.git)
+- [arduino-midi](https://github.com/pschatzmann/arduino-midi.git)
 
 
 ## The Sketch
