@@ -1,7 +1,4 @@
-I made the __[Synthesis ToolKit (SKT)](https://ccrma.stanford.edu/software/stk/fundamentals.html)__ available as [__Arduino Library__](https://github.com/pschatzmann/Arduino-STK).
  
-The Synthesis ToolKit in C++ (STK) is a set of open source __audio signal processing and algorithmic synthesis__ classes written in the C++ programming language. STK was designed to facilitate rapid development of music synthesis and audio processing software, with an emphasis on cross-platform functionality, realtime control, ease of use, and educational example code.
-
 I have demonstrated the __MIDI Bluetooth__ functionality where we can receive MIDI messages over BLE in [one of my last posts](https://www.pschatzmann.ch/home/2020/09/28/the-synthesis-toolkit-skt-library-for-the-arduino-esp32-midi/). Today I will investigate if it is possible to combine this with the output of __sound to Bluetooth with A2DP__ that I have demonstrated in my [first post](https://www.pschatzmann.ch/home/2020/09/24/the-synthesis-toolkit-skt-library-for-the-arduino-esp32/).
 
 ## The Challenge
