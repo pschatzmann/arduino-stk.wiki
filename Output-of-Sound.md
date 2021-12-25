@@ -59,7 +59,7 @@ loop(){
 }
 
 ```
-Here the Stk framework is generating 1 channel of sound data to the I2SStream of the audiotools. Fortunately, we have a standardized way to configure I2S across processors.
+Here the Stk framework is generating 1 channel of sound data to the I2SStream of the audiotools. Fortunately, we have a standardized way to configure output classes across processors.
 
 
 
