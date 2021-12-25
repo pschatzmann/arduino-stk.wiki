@@ -21,7 +21,7 @@ This will output 1 channel of audio data. If you increase the value to 2 the cla
 
 ## Output of Sound using ArdStreamOut
 
-The ArdStreamOut class is used to convert the float values into int16_t values with n channels. In Arduino the I2S class is usually implemented as a subclass of Stream. So we can use it as follows:
+The [ArdStreamOut class[(https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1ArdStreamTextOut.html) is used to convert the float values into int16_t values with n channels. In Arduino the I2S class is usually implemented as a subclass of Stream. So we can use it as follows:
 
 ```
 int channels = 2
