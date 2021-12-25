@@ -42,7 +42,6 @@ In order to bring more standardisation across processors I started the [Arduino 
 
 ```
 
-int channels = 2
 I2SStream i2s
 ArdStreamOut out(i2s, 1);
 Clarinette clarinette;
@@ -60,6 +59,8 @@ loop(){
 }
 
 ```
+Here the Stk framework is generating 1 channel of sound data to the I2SStream of the audiotools. Fortunatly, we have a standarized way to configure I2S across processors.
+
 
 
 
