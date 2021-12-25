@@ -1,1 +1,1 @@
-Welcome to the Arduino-STK wiki!
+[Output of Sound](https://github.com/pschatzmann/Arduino-STK/wiki/Output-of-Sound)
