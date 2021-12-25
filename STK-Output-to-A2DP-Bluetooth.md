@@ -22,7 +22,6 @@ We receive MIDI messages via BLE, convert them to sound and send the output to t
 The sketch is surprisingly short:
 
 ```
-#define __BT_A2DP__
 #include "StkAll.h"
 
 Clarinet clarinet(440);
