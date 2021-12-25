@@ -40,6 +40,8 @@ This naturally only works if your Arduino implementation provides the I2S class 
 
 In order to bring more standardisation across processors I started the [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) project which will support different output methods and microcontroller Architectures.
 
+```
+
 int channels = 2
 I2SStream i2s
 ArdStreamOut out(i2s, 1);
