@@ -13,6 +13,8 @@ Make sure that you have the latest versions of following libraries installed
 - [ESP32-A2DP](https://github.com/pschatzmann/ESP32-A2DP.git)
 - [arduino-midi](https://github.com/pschatzmann/arduino-midi.git)
 
+You also need to uncomment the __#define __BT_A2DP__ in ArdConfig.h__!
+
 
 ## The Sketch
 We receive MIDI messages via BLE, convert them to sound and send the output to the Bluetooth Sink (e.g. Bluetooth loudspeakers). 
