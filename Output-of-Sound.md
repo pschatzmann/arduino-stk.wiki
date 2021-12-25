@@ -1,7 +1,7 @@
 
 You can call the tick() method on any STK Instrument to provide the next sound sample. The value is a float in the range of -1.0 to 1.0. that you can use as basis for the audio input of your microcontroller.
 
-Unfortunately the audio output classes have not been standardized across the different microcontrollers. But usually you can use a Stream class accepting int16_t values. 
+Unfortunately the audio output classes have not been standardized across the different microcontrollers. But usually you can use a Stream class accepting int16_t values, so I creates some Arduino specific classes to simplify the output. Here is the overview:
 
 ## Output of Sound using ArdStreamTextOut
 
