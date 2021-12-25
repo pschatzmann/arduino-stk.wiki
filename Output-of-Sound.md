@@ -1,4 +1,3 @@
-# Output of Sound 
 
 You can call the tick() method on any STK Instrument to provide the next sound sample. The value is a float in the range of -1.0 to 1.0. that you can use as basis for the audio input of your microcontroller.
 
