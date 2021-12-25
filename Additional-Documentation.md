@@ -1,1 +1,0 @@
-[Change History](https://github.com/pschatzmann/Arduino-STK/wiki/Change-History)
