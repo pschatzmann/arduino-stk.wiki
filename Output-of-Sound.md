@@ -15,6 +15,7 @@ Clarinette clarinette;
 loop(){
    out.tick(clarinette.tick())
 }
+```
 
 This will output 1 channel of audio data. If you increase the value to 2 the clarinette samples are copied into 2 output channels. 
 
