@@ -61,6 +61,37 @@ loop(){
 ```
 Here the Stk framework is generating 1 channel of sound data to the I2SStream of the audiotools. Fortunately, we have a standardized way to configure output classes across processors.
 
+## ESP32 I2S
+
+I started the development for this project on a ESP32 and therefore, for the completeness sake I finally have to mention the ArdI2SOut class which is only available on the ESP32 microcontrollers! 
+
+```
+
+ArdI2SOut out(i2s);
+Clarinette clarinette;
+...
+
+setup(){
+  i2s_pin_config_t my_pin_config = {
+      .bck_io_num = 26,
+      .ws_io_num = 25,
+      .data_out_num = 22,
+      .data_in_num = I2S_PIN_NO_CHANGE
+  };
+
+  out.setPinConfig(my_pin_config);
+}
+
+loop(){
+   out.tick(clarinette.tick())
+}
+
+```
+ 
+
+
+
+
 
 
 
