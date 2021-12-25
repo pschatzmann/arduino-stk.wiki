@@ -87,6 +87,7 @@ setup(){
   };
 
   out.setPinConfig(my_pin_config);
+  out.begin();
 }
 
 loop(){
