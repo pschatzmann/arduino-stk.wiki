@@ -8,6 +8,8 @@ Unfortunately the audio output classes have not been standardized across the dif
 You can use the [ArdStreamTextOut](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1ArdStreamTextOut.html) to visualize the generated sound in the Arduino Serial Plotter: The overall program logic looks as follows:
 
 ```
+#include "StkAll.h"
+
 int channels = 1
 ArdStreamTextOut out(Serial, channels);
 Clarinette clarinette;
@@ -24,6 +26,8 @@ This will output 1 channel of audio data. If you increase the value to 2 the cla
 The [ArdStreamOut class](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1ArdStreamOut.html) is used to convert the float values into int16_t values with n channels. In Arduino the I2S class is usually implemented as a subclass of Stream. So we can use it as follows:
 
 ```
+#include "StkAll.h"
+
 int channels = 2
 ArdStreamOut out(I2S, 2);
 Clarinette clarinette;
@@ -41,6 +45,8 @@ This naturally only works if your Arduino implementation provides the I2S class 
 In order to bring more standardisation across processors I started the [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) project which will support different output methods (I2S, Analog, PWM) and microcontroller Architectures.
 
 ```
+#include "AudioTools.h
+#include "StkAll.h"
 
 I2SStream i2s
 ArdStreamOut out(i2s, 1);
@@ -66,6 +72,7 @@ Here the Stk framework is generating 1 channel of sound data to the I2SStream of
 I started the development for this project on a ESP32 and therefore, for the completeness sake I finally have to mention the [ArdI2SOut](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1ArdI2SOut.html) class which is only available on the ESP32 microcontrollers! 
 
 ```
+#include "StkAll.h"
 
 ArdI2SOut out(i2s);
 Clarinette clarinette;
