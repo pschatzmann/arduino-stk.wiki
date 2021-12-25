@@ -23,7 +23,7 @@ We receive MIDI messages via BLE, convert them to sound and send the output to t
 The sketch is surprisingly short:
 
 ```
-#include "Stk.h"
+#include "StkAll.h"
 #include "ArdBtSource.h"
 
 Clarinet clarinet(440);
