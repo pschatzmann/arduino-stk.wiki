@@ -40,7 +40,7 @@ loop(){
 ```
 This naturally only works if your Arduino implementation provides the I2S class and in your specific case it might be called slightly different. Do not forget to configure I2S as sample size of 16 and the sample rate that you determine with the help of the stk sampleRate() method!
 
-## Arduino Audio Tools
+## Arduino Audio Tools - I2S
 
 In order to bring more standardisation across processors I started the [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) project which will support different output methods (I2S, Analog, PWM) and microcontroller Architectures.
 
