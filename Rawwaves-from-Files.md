@@ -3,6 +3,8 @@ This library uses some prerecorded sounds that can be found in the [rawwaves](ht
 By default these sounds are loaded from __progmem__ and there is no need for any files.
 You can however still use the file based approach e.g. on an ESP32:
 
+## Instructions
+
  - Make sure that files are stored on SD in the __/rawwaves__ directory
  - In __ArdConfig.h__ make sure that we used __#define STK_USE_FILES__. In PlatformIO this can be handled more elegantly!
  - Initialize SDMMC in the setup()
