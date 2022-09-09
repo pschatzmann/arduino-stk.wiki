@@ -16,3 +16,7 @@ You can however still use the file based approach e.g. on an ESP32:
   - If you use an __AudioKit__: all switches must be switched on
 
 __WARNING:__ Please note that you can only load information from files after the SD_MMC.begin() has been executed: Therefore __you can't define Instruments that rely on files as global variables__!
+
+## Example
+
+- [Example Arduino Sketch](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stk/streams-stk_files-audiokit/streams-stk_files-audiokit.ino).
