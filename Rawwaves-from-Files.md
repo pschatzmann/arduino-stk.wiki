@@ -1,6 +1,6 @@
 This library uses some prerecorded sounds that can be found in the [rawwaves](https://github.com/pschatzmann/Arduino-STK/tree/v1.1.1/rawwaves) directory. 
 
-By default these sounds are loaded from __progmem__.
+By default these sounds are loaded from __progmem__ and there is no need for any files.
 You can however still use the file based approach e.g. on an ESP32:
 
  - Make sure that files are stored on SD in the /rawwaves directory
