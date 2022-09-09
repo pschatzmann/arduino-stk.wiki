@@ -46,7 +46,7 @@ In order to bring more standardisation across processors I started the [Arduino 
 
 ```
 #include "AudioTools.h
-#include "StkAll.h"
+#include "AudioLibs/AudioSTK.h"
 
 Clarinette clarinette;
 STKStream<Instrmnt> in(clarinette);
