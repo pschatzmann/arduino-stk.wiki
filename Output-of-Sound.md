@@ -48,22 +48,27 @@ In order to bring more standardisation across processors I started the [Arduino 
 #include "AudioTools.h
 #include "StkAll.h"
 
-I2SStream i2s
-ArdStreamOut out(i2s, 1);
 Clarinette clarinette;
+STKStream<Instrmnt> in(clarinette);
+I2SStream out
+StreamCopy copier(out, in);
+
 ...
 
 setup(){
-  auto cfg = i2s.defaultConfig()
-  cfg.channels = 1;
-  cfg.sample_rate = Stk::sampleRate();
-  i2s.begin(cfg);
+  // setup input
+  auto icfg = in.defaultConfig();
+  in.begin(icfg);
+
+  // setup output
+  auto ocfg = out.defaultConfig(TX_MODE);
+  ocfg.copyFrom(icfg);
+  out.begin(ocfg);
 }
 
 loop(){
-   out.tick(clarinette.tick())
+   copier.copy();
 }
-
 ```
 Here the Stk framework is generating 1 channel of sound data to the I2SStream of the audiotools. Fortunately, we have a standardized way to configure output classes across processors.
 
