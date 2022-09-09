@@ -14,3 +14,5 @@ You can however still use the file based approach e.g. on an ESP32:
 ```
   - Double check that the generated file names are __prefixed with "/sdcard/rawwaves/"__
   - If you use an __AudioKit__: all switches must be switched on
+
+Please note that you can only use this functionality after the SD_MMC.begin() has been executed: Therefore __you can't define Instruments that rely on files as global variables__!
