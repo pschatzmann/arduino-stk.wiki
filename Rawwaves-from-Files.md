@@ -13,4 +13,4 @@ You can however still use the file based approach e.g. on an ESP32:
   }
 ```
   - Double check that the generated file names are prefixed by "/sdcard/rawwaves/"
-  - On AudiKit all switches must be switched on
+  - If you use an AudioKit: all switches must be switched on
