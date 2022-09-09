@@ -3,9 +3,8 @@ This library uses some prerecorded sounds that can be found in the [rawwaves](ht
 By default these sounds are loaded from __progmem__ and there is no need for any files.
 You can however still use the file based approach e.g. on an ESP32:
 
- - Make sure that files are stored on SD in the /rawwaves directory
- - In ArdConfig.h make sure that we used #define STK_USE_FILES. In PlatformIO this can be handled more elegantly!
- - On AudiKit all switches must be switched on
+ - Make sure that files are stored on SD in the __/rawwaves__ directory
+ - In __ArdConfig.h__ make sure that we used __#define STK_USE_FILES__. In PlatformIO this can be handled more elegantly!
  - Initialize SDMMC in the setup()
 ```
   if(!SD_MMC.begin("/sdcard", true)){    // 1-bit mode
@@ -14,3 +13,4 @@ You can however still use the file based approach e.g. on an ESP32:
   }
 ```
   - Double check that the generated file names are prefixed by "/sdcard/rawwaves/"
+  - On AudiKit all switches must be switched on
