@@ -1,13 +1,39 @@
 
 ## Properly working instruments
 
+- BeeThree
+- BlowHole
+- Bowed (if sample rate <= 22050)
 - Clarinet
+- Drummer
+- FMVoices
 - Rhodey
 - TubeBell 
-- Wurley  
+- Mandolin
+- ModalBar
+- Moog
+- Plucked
+- Shakers
+- SingWave
+- Sitar
+- StifKarp
+- TubeBell
+- Wurley
 
-## Instruments with Issues
+## Instruments with Potential Issues
 
-- FMVoices: fizzy sounds
-- PercFlut: cracking sounds
-- HevyMetl: some notes have issues
+- BandedWG: raising Exception
+- BlowBotl: scratching sound
+- Brass: no clean sound on low notes
+- Most FM Instruments have problems
+  - FMVoices: fizzy sounds
+  - PercFlut: cracking sounds
+  - HevyMetl: some notes have issues
+- Recorder (not sure)
+- Resonate: seems to produce just random noise
+- Simple: raising Exception
+- VoicForm: not sure how to use this class
+- Whistle: strange sound
+
+
+
