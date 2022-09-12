@@ -31,7 +31,7 @@ I was testing the different [Instruments](https://pschatzmann.github.io/Arduino-
   - HevyMetl: some notes have issues
 - Recorder (not sure)
 - Resonate: seems to produce just random noise
-- Simple: raising Exception
+- Simple: low frequencies are very noisy
 - VoicForm: not sure how to use this class
 - Whistle: strange sound
 
