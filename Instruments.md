@@ -10,3 +10,4 @@
 
 - FMVoices: fizzy sounds
 - PercFlut: cracking sounds
+- HevyMetl: some notes have issues
