@@ -33,7 +33,7 @@ I was testing the different [Instruments](https://pschatzmann.github.io/Arduino-
 - Resonate: seems to produce just random noise
 - Simple: low frequencies are very noisy
 - VoicForm: not sure how to use this class
-- Whistle: strange sound
+- Whistle: nobody whistles like this!
 
 
 
