@@ -7,7 +7,6 @@ I was testing the different [Instruments](https://pschatzmann.github.io/Arduino-
 - Bowed (if sample rate <= 22050)
 - Clarinet
 - Drummer
-- FMVoices
 - Rhodey
 - TubeBell 
 - Mandolin
