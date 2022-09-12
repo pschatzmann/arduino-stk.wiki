@@ -22,7 +22,7 @@ I was testing the different [Instruments](https://pschatzmann.github.io/Arduino-
 
 ## Instruments with Potential Issues
 
-- BandedWG: raising Exception
+- BandedWG: raising Exception in resize (potentially not enough RAM)
 - BlowBotl: scratching sound
 - Brass: no clean sound on low notes
 - Most FM Instruments have problems
