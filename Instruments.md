@@ -14,6 +14,7 @@ I was testing the different [Instruments](https://pschatzmann.github.io/Arduino-
 - ModalBar
 - Moog
 - Plucked
+- Saxofony
 - Shakers
 - SingWave
 - Sitar
