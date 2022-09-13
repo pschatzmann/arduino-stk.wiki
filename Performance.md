@@ -6,7 +6,7 @@ It is critical that you can generate all the needed samples within the indicated
 
 I was measuring the speed of the different instruments on an different microcontrollers. 
 
-__Time for 10 sec music at 44100 samples per second__
+__Time to generate 10 sec music at 44100 samples per second__
 
 
 
