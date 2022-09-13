@@ -9,7 +9,6 @@ I was measuring the speed of the different instruments on an different microcont
 __Time for 10 sec music at 44100 samples per second__
 
 
-<BODY TEXT="#000000">
 <TABLE CELLSPACING="0" COLS="4" BORDER="0">
 	<COLGROUP WIDTH="168"></COLGROUP>
 	<COLGROUP SPAN="3" WIDTH="115"></COLGROUP>
@@ -182,9 +181,7 @@ __Time for 10 sec music at 44100 samples per second__
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 </TABLE>
-</BODY>
 
-</HTML>
 
 ## Conclusions
 Many instruments can be used on the __ESP32__, put we are limited in the number of polyphonic voices. The __RP2040 is too slow__ for the selected sample rate!
