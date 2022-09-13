@@ -17,7 +17,6 @@ The [Voicer](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Voicer.h
 - Plucked
 - Saxofony
 - Shakers
-- SingWave
 - Sitar
 - StifKarp
 - TubeBell
