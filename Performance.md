@@ -35,7 +35,7 @@ Time for 10 sec music at 44100 samples per second
 - Simple: 2.000000 sec
 - Whistle: 37.664000 sec
 
-## Sketch
+## Arduino Sketch
 
 The [Instrument Performance Sketch](https://github.com/pschatzmann/Arduino-STK/blob/master/examples/PerformanceInstruments/PerformanceInstruments.ino) can be found on github.
 
