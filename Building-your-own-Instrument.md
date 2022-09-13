@@ -8,9 +8,15 @@ The tick() can be created from [Generators](https://pschatzmann.github.io/Arduin
 
 To handle the noteOn and noteOff you could simply set the amplitude to 1.0, if it is on or 0.0, if it is off. It is better however to handle this dynamically with the help of some Envelope Generators: [ADSR](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1ADSR.html), [Asymp](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Asymp.html), [Envelope](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Envelope.html). 
 
+## Implementation
+
 ```
 class MyFirstInstrument public Instrmnt  {
   public:
+    MyFirstInstrument() {
+      adsr.setAllTimes( 0.005, 0.01, 0.8, 0.010 );
+      echo.setDelay(1024);
+    }
 
      //! Start a note with the given frequency and amplitude.
     void noteOn( StkFloat frequency, StkFloat amplitude ) {
@@ -33,5 +39,9 @@ class MyFirstInstrument public Instrmnt  {
 };
 
 ```
+
+## Example
+
+An [example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stk/streams-stk_myinstrument-audiokit) can be found on Github
 
 
