@@ -23,14 +23,13 @@ class MyFirstInstrument public Instrmnt  {
        adsr.keyOff();
     }
 
-    float tick() {
-       return echo.tick(wave.tick())*adsr.tick();
+    float tick(unsigned int channel = 0) {
+       return wave.tick()*adsr.tick();
     }
 
   protected:
     SineWave wave;
     ADSR adsr;
-    Echo echo;
 };
 
 ```
