@@ -238,7 +238,7 @@ __Time to generate 10 sec music at 44100 samples per second__
 </TABLE>
 
 ## Conclusions
-Many instruments can be used on the __ESP32__, put we are limited in the number of polyphonic voices. The __ESP32-C3 RISC Processor__ and the __RP2040 are too slow__ for the selected sample rate! 
+Many instruments can be used on the __ESP32__, put we are limited in the number of polyphonic voices. The __ESP32-C3 RISC Processor__ and the __RP2040 are too slow__ for the selected sample rate! Reducing it down to 16000 should however enable most instruments.
 
 I was disappointed with the performance of the __STM32 Blackpill__ which boasts of having a floating point unit! 
 
