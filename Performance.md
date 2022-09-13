@@ -8,21 +8,6 @@ I was measuring the speed of the different instruments on an different microcont
 
 __Time for 10 sec music at 44100 samples per second__
 
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
-
-<HTML>
-<HEAD>
-	
-	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=utf-8">
-	<TITLE></TITLE>
-	<META NAME="GENERATOR" CONTENT="LibreOffice 4.0.6.2 (MacOSX)">
-	<STYLE>
-		<!-- 
-		BODY,DIV,TABLE,THEAD,TBODY,TFOOT,TR,TH,TD,P { font-family:"Arial"; font-size:x-small }
-		 -->
-	</STYLE>
-	
-</HEAD>
 
 <BODY TEXT="#000000">
 <TABLE CELLSPACING="0" COLS="4" BORDER="0">
