@@ -1,6 +1,5 @@
 ## Overview
-
-If you want to play multiple instruments at the same time it is critical that you can generate all the needed samples within the indicated sample rate. If it takes longer to generate the examples then to play them, the instrument can not be used for life playing!
+It is critical that you can generate all the needed samples within the indicated sample rate! The speed is also driving the __polyphonic performance__ of the instrument. If it takes longer to generate all samples then to play them, the instrument can not be used for life playing!
 
 
 ## ESP32
