@@ -1,4 +1,5 @@
 - [Output of Sound](https://github.com/pschatzmann/Arduino-STK/wiki/Output-of-Sound)
 - [Output to A2DP Bluetooth](https://github.com/pschatzmann/Arduino-STK/wiki/STK-Output-to-A2DP-Bluetooth)
 - [Instruments](https://github.com/pschatzmann/Arduino-STK/wiki/Instruments)
+- [Building your own Instruments](https://github.com/pschatzmann/Arduino-STK/wiki/Building-your-own-Instrument)
 - [Rawwaves from Files](https://github.com/pschatzmann/Arduino-STK/wiki/Rawwaves-from-Files)
