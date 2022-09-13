@@ -4,6 +4,8 @@ It is very easy to build your own instrument: just create a new subclass of Inst
 - noteOff
 - tick
 
+To handle the noteOn and noteOff you could simply set the amplitude to 1.0 if it is on or 0.0 if it is off. It is better however to handle this dynamically e.g. with the help of some Envelope Generators: ADSR, Asymp, Envelope 
+
 The tick() can be created from [Generators](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Generator.html) combined with some [Effects](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Effect.html) and/or [Filters](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Filter.html). 
 
 ```
