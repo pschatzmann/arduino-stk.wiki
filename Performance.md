@@ -1,7 +1,11 @@
+## Overview
+
+If you want to play multiple instruments at the same time it is critical that you can generate all the needed samples within the indicated sample rate. If it takes longer to generate the examples then to play them, the instrument can not be used for life playing!
+
+
 ## ESP32
 
-I was measuring the speed of the different instruments on an ESP32. If you want to play multiple instruments at the same time it is critical that you can generate all the needed samples within the indicated sample rate:
-
+I was measuring the speed of the different instruments on an ESP32. 
 Time for 10 sec music at 44100 samples per second
 - BeeThree: 3.563000 sec
 - BlowHole: 2.117000 sec
@@ -30,5 +34,10 @@ Time for 10 sec music at 44100 samples per second
 - Resonate: 0.972000 sec
 - Simple: 2.000000 sec
 - Whistle: 37.664000 sec
+
+## Sketch
+
+The [Instrument Performance Sketch](https://github.com/pschatzmann/Arduino-STK/blob/master/examples/PerformanceInstruments/PerformanceInstruments.ino) can be found on github.
+
 
 
