@@ -9,182 +9,210 @@ I was measuring the speed of the different instruments on an different microcont
 __Time for 10 sec music at 44100 samples per second__
 
 
-<TABLE CELLSPACING="0" COLS="4" BORDER="0">
+
+<TABLE CELLSPACING="0" COLS="5" BORDER="0">
 	<COLGROUP WIDTH="168"></COLGROUP>
-	<COLGROUP SPAN="3" WIDTH="115"></COLGROUP>
+	<COLGROUP SPAN="4" WIDTH="115"></COLGROUP>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Instrument</FONT></TD>
-		<TD ALIGN="LEFT">ESP32</TD>
-		<TD ALIGN="LEFT">RP2040</TD>
+		<TD ALIGN="RIGHT">ESP32</TD>
+		<TD ALIGN="RIGHT">RP2040</TD>
+		<TD ALIGN="RIGHT">STM32 Backpill</TD>
 		<TD ALIGN="LEFT">Unit</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">BeeThree</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="3.563" SDNUM="9;">3.563</TD>
 		<TD ALIGN="RIGHT" SDVAL="25.805" SDNUM="9;">25.805</TD>
+		<TD ALIGN="RIGHT" SDVAL="7.343" SDNUM="9;">7.343</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">BlowHole</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="2.117" SDNUM="9;">2.117</TD>
 		<TD ALIGN="RIGHT" SDVAL="23.245" SDNUM="9;">23.245</TD>
+		<TD ALIGN="RIGHT" SDVAL="4.706" SDNUM="9;">4.706</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Bowed</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="17.748" SDNUM="9;">17.748</TD>
 		<TD ALIGN="RIGHT" SDVAL="32.134" SDNUM="9;">32.134</TD>
+		<TD ALIGN="RIGHT" SDVAL="47.184" SDNUM="9;">47.184</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Clarinet</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="1.588" SDNUM="9;">1.588</TD>
 		<TD ALIGN="RIGHT" SDVAL="12.922" SDNUM="9;">12.922</TD>
+		<TD ALIGN="RIGHT" SDVAL="3.296" SDNUM="9;">3.296</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Drummer</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="0.114" SDNUM="9;">0.114</TD>
 		<TD ALIGN="RIGHT" SDVAL="0.507" SDNUM="9;">0.507</TD>
+		<TD ALIGN="RIGHT">na</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Flute</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="1.969" SDNUM="9;">1.969</TD>
 		<TD ALIGN="RIGHT" SDVAL="16.884" SDNUM="9;">16.884</TD>
+		<TD ALIGN="RIGHT" SDVAL="4.462" SDNUM="9;">4.462</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Rhodey</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="4.178" SDNUM="9;">4.178</TD>
 		<TD ALIGN="RIGHT" SDVAL="32.288" SDNUM="9;">32.288</TD>
+		<TD ALIGN="RIGHT" SDVAL="8.76" SDNUM="9;">8.76</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">TubeBell</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="4.348" SDNUM="9;">4.348</TD>
 		<TD ALIGN="RIGHT" SDVAL="32.798" SDNUM="9;">32.798</TD>
+		<TD ALIGN="RIGHT" SDVAL="8.902" SDNUM="9;">8.902</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Mandolin</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="1.102" SDNUM="9;">1.102</TD>
 		<TD ALIGN="RIGHT" SDVAL="13.205" SDNUM="9;">13.205</TD>
+		<TD ALIGN="RIGHT" SDVAL="2.489" SDNUM="9;">2.489</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">ModalBar</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="0.677" SDNUM="9;">0.677</TD>
 		<TD ALIGN="RIGHT" SDVAL="17.875" SDNUM="9;">17.875</TD>
+		<TD ALIGN="RIGHT" SDVAL="1.895" SDNUM="9;">1.895</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Moog</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="1.17" SDNUM="9;">1.17</TD>
 		<TD ALIGN="RIGHT" SDVAL="14.71" SDNUM="9;">14.71</TD>
+		<TD ALIGN="RIGHT" SDVAL="3.035" SDNUM="9;">3.035</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Plucked</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="0.235" SDNUM="9;">0.235</TD>
 		<TD ALIGN="RIGHT" SDVAL="3.783" SDNUM="9;">3.783</TD>
+		<TD ALIGN="RIGHT" SDVAL="0.608" SDNUM="9;">0.608</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Saxofony</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="1.73" SDNUM="9;">1.73</TD>
 		<TD ALIGN="RIGHT" SDVAL="21.633" SDNUM="9;">21.633</TD>
+		<TD ALIGN="RIGHT" SDVAL="3.732" SDNUM="9;">3.732</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Shakers</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="0.111" SDNUM="9;">0.111</TD>
 		<TD ALIGN="RIGHT" SDVAL="0.424" SDNUM="9;">0.424</TD>
+		<TD ALIGN="RIGHT" SDVAL="0.347" SDNUM="9;">0.347</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Sitar</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="1.206" SDNUM="9;">1.206</TD>
 		<TD ALIGN="RIGHT" SDVAL="7.615" SDNUM="9;">7.615</TD>
+		<TD ALIGN="RIGHT" SDVAL="2.833" SDNUM="9;">2.833</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">StifKarp</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="0.683" SDNUM="9;">0.683</TD>
 		<TD ALIGN="RIGHT" SDVAL="18.049" SDNUM="9;">18.049</TD>
+		<TD ALIGN="RIGHT" SDVAL="1.983" SDNUM="9;">1.983</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">TubeBell</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="4.349" SDNUM="9;">4.349</TD>
 		<TD ALIGN="RIGHT" SDVAL="32.798" SDNUM="9;">32.798</TD>
+		<TD ALIGN="RIGHT" SDVAL="8.902" SDNUM="9;">8.902</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Wurley</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="4.154" SDNUM="9;">4.154</TD>
 		<TD ALIGN="RIGHT" SDVAL="32.01" SDNUM="9;">32.01</TD>
+		<TD ALIGN="RIGHT" SDVAL="8.683" SDNUM="9;">8.683</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">BlowBotl</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="2.782" SDNUM="9;">2.782</TD>
 		<TD ALIGN="RIGHT" SDVAL="17.962" SDNUM="9;">17.962</TD>
+		<TD ALIGN="RIGHT" SDVAL="5.915" SDNUM="9;">5.915</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Brass</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="1.637" SDNUM="9;">1.637</TD>
 		<TD ALIGN="RIGHT" SDVAL="15.38" SDNUM="9;">15.38</TD>
+		<TD ALIGN="RIGHT" SDVAL="3.617" SDNUM="9;">3.617</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">FMVoices</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="9.865" SDNUM="9;">9.865</TD>
 		<TD ALIGN="RIGHT" SDVAL="45.061" SDNUM="9;">45.061</TD>
+		<TD ALIGN="RIGHT" SDVAL="18.113" SDNUM="9;">18.113</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">PercFlut</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="11.777" SDNUM="9;">11.777</TD>
 		<TD ALIGN="RIGHT" SDVAL="47.937" SDNUM="9;">47.937</TD>
+		<TD ALIGN="RIGHT" SDVAL="21.327" SDNUM="9;">21.327</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">HevyMetl</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="11.351" SDNUM="9;">11.351</TD>
 		<TD ALIGN="RIGHT" SDVAL="46.699" SDNUM="9;">46.699</TD>
+		<TD ALIGN="RIGHT" SDVAL="20.48" SDNUM="9;">20.48</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Recorder</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="53.974" SDNUM="9;">53.974</TD>
 		<TD ALIGN="RIGHT" SDVAL="119.6" SDNUM="9;">119.6</TD>
+		<TD ALIGN="RIGHT" SDVAL="84.332" SDNUM="9;">84.332</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Resonate</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="0.972" SDNUM="9;">0.972</TD>
 		<TD ALIGN="RIGHT" SDVAL="5.681" SDNUM="9;">5.681</TD>
+		<TD ALIGN="RIGHT" SDVAL="1.885" SDNUM="9;">1.885</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Simple</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="2" SDNUM="9;">2</TD>
 		<TD ALIGN="RIGHT" SDVAL="12.641" SDNUM="9;">12.641</TD>
+		<TD ALIGN="RIGHT" SDVAL="4.573" SDNUM="9;">4.573</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">Whistle</FONT></TD>
 		<TD ALIGN="RIGHT" SDVAL="37.664" SDNUM="9;">37.664</TD>
 		<TD ALIGN="RIGHT" SDVAL="85.35" SDNUM="9;">85.35</TD>
+		<TD ALIGN="RIGHT" SDVAL="82.983" SDNUM="9;">82.983</TD>
 		<TD ALIGN="LEFT">sec</TD>
 	</TR>
 </TABLE>
 
-
 ## Conclusions
-Many instruments can be used on the __ESP32__, put we are limited in the number of polyphonic voices. The __RP2040 is too slow__ for the selected sample rate!
+Many instruments can be used on the __ESP32__, put we are limited in the number of polyphonic voices. The __RP2040 is too slow__ for the selected sample rate! I was disappointed from the performance of the STM32 Blackpill which should have a floating point unit! 
 
 ## Arduino Sketch
 
