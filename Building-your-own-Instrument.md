@@ -1,8 +1,4 @@
-It is very easy to build your own instrument. 
-
-## The Simple Case
-
-If you want to use your new class just in your AudioTools, just create a new subclass of Instrmnt that provides the following methods:
+It is very easy to build your own instrument: just create a new subclass of Instrmnt that provides the following methods:
 
 - noteOn
 - noteOff
