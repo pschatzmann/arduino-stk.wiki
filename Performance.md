@@ -2,7 +2,7 @@
 
 I was measuring the speed of the different instruments on an ESP32. If you want to play multiple instruments at the same time it is critical that you can generate all the needed samples within the indicated sample rate:
 
-Time for 10 sec music at 44100.000000 samples per second
+Time for 10 sec music at 44100 samples per second
 - BeeThree: 3.563000 sec
 - BlowHole: 2.117000 sec
 - Bowed: 17.748000 sec
