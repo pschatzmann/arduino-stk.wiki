@@ -4,7 +4,7 @@ It is very easy to build your own instrument: just create a new subclass of Inst
 - noteOff
 - tick
 
-The tick() can be created from a [Generator](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Generator.html) combined with some [Effects](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Effect.html) and/or [Filters](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Filter.html). 
+The tick() can be created from [Generators](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Generator.html) combined with some [Effects](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Effect.html) and/or [Filters](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Filter.html). 
 
 ```
 class MyFirstInstrument public Instrmnt  {
