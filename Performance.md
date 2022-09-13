@@ -2,7 +2,7 @@
 It is critical that you can generate all the needed samples within the indicated sample rate! The speed is also driving the __polyphonic performance__ of the instrument. If it takes longer to generate all samples then to play them, the instrument can not be used for life playing!
 
 
-## ESP32
+## Measurements
 
 I was measuring the speed of the different instruments on an different microcontrollers. 
 
@@ -185,6 +185,9 @@ __Time for 10 sec music at 44100 samples per second__
 </BODY>
 
 </HTML>
+
+## Conclusions
+Many instruments can be used on the __ESP32__, put we are limited in the number of polyphonic voices. The __RP2040 is too slow__ for the selected sample rate!
 
 ## Arduino Sketch
 
