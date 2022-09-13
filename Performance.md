@@ -4,8 +4,10 @@ It is critical that you can generate all the needed samples within the indicated
 
 ## ESP32
 
-I was measuring the speed of the different instruments on an ESP32. 
-Time for 10 sec music at 44100 samples per second
+I was measuring the speed of the different instruments on an different microcontrollers. 
+
+__Time for 10 sec music at 44100 samples per second__
+
 - BeeThree: 3.563000 sec
 - BlowHole: 2.117000 sec
 - Bowed: 17.748000 sec
