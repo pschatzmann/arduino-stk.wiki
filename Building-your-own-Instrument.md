@@ -22,12 +22,13 @@ class MyFirstInstrument public Instrmnt  {
     }
 
     float tick() {
-       return wave.tick()*adsr.tick();
+       return echo.tick(wave.tick())*adsr.tick();
     }
 
   protected:
     SineWave wave;
     ADSR adsr;
+    Echo echo;
 };
 
 ```
