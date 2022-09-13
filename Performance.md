@@ -214,7 +214,7 @@ __Time for 10 sec music at 44100 samples per second__
 ## Conclusions
 Many instruments can be used on the __ESP32__, put we are limited in the number of polyphonic voices. The __RP2040 is too slow__ for the selected sample rate! 
 
-I was disappointed from the performance of the STM32 Blackpill which boasts of having a floating point unit! 
+I was disappointed from the performance of the __STM32 Blackpill__ which boasts of having a floating point unit! 
 
 ## Arduino Sketch
 
