@@ -244,6 +244,8 @@ The __ESP32-C3 RISC Processor__ and the __RP2040 are too slow__ for the selected
 
 I was disappointed with the performance of the __STM32 Blackpill__ which boasts of having a floating point unit! 
 
+The library is compiling on an __ESP8266__ - however there is __not enough memory__ for most instruments!
+
 ## Arduino Sketch
 
 The [Instrument Performance Sketch](https://github.com/pschatzmann/Arduino-STK/blob/master/examples/PerformanceInstruments/PerformanceInstruments.ino) can be found on github.
