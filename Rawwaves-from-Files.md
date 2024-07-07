@@ -21,4 +21,4 @@ __WARNING:__ Please note that you can only load information from files after the
 
 ## Example
 
-- [Example Arduino Sketch](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stk/streams-stk_files-audiokit/streams-stk_files-audiokit.ino).
+- [Example Arduino Sketch](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-dsp/examples-stk/streams-stk_files-audiokit/streams-stk_files-audiokit.ino).
