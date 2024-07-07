@@ -1,4 +1,4 @@
-I was testing the different [Instruments](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Instrmnt.html) on an [AudioKit](https://github.com/pschatzmann/arduino-audiokit) with the default sample rate proposed by STK.
+I was testing the different [Instruments](https://pschatzmann.github.io/arduino-stk/html/classstk_1_1Instrmnt.html) on an [AudioKit](https://github.com/pschatzmann/arduino-audiokit) with the default sample rate proposed by STK.
 The [Voicer](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1Voicer.html) can be used to output the sound of multiple instruments at the same time and it is using midi-notes (and not frequencies) as input.
 
 ## Properly working instruments
