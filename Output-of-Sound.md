@@ -1,4 +1,4 @@
-Here is the [class diagram of the output classes](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1WvOut.html).
+Here is the [class diagram of the output classes](https://pschatzmann.github.io/arduino-stk/html/classstk_1_1WvOut.html).
 
 You can call the tick() method on any STK Instrument to provide the next sound sample. The value is a float in the range of -1.0 to 1.0. that you can use as basis for the audio input of your microcontroller.
 
@@ -6,7 +6,7 @@ Unfortunately the audio output classes have not been standardized across the dif
 
 ## Output of Sound using ArdStreamTextOut
 
-You can use the [ArdStreamTextOut](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1ArdStreamTextOut.html) to visualize the generated sound in the Arduino Serial Plotter: The overall program logic looks as follows:
+You can use the [ArdStreamTextOut](https://pschatzmann.github.io/arduino-stk/html/classstk_1_1ArdStreamTextOut.html) to visualize the generated sound in the Arduino Serial Plotter: The overall program logic looks as follows:
 
 ```
 #include "StkAll.h"
