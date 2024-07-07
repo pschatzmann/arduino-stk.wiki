@@ -24,7 +24,7 @@ This will output 1 channel of audio data. If you increase the value to 2 the cla
 
 ## Output of Sound using ArdStreamOut
 
-The [ArdStreamOut class](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1ArdStreamOut.html) is used to convert the float values into int16_t values with n channels. In Arduino the I2S class is usually implemented as a subclass of Stream. So we can use it as follows:
+The [ArdStreamOut class](https://pschatzmann.github.io/arduino-stk/html/classstk_1_1ArdStreamOut.html) is used to convert the float values into int16_t values with n channels. In Arduino the I2S class is usually implemented as a subclass of Stream. So we can use it as follows:
 
 ```
 #include "StkAll.h"
@@ -75,7 +75,7 @@ Here the Stk framework is generating 1 channel of sound data to the I2SStream of
 
 ## ESP32 I2S
 
-I started the development for this project on a ESP32 and therefore, for the completeness sake I finally have to mention the [ArdI2SOut](https://pschatzmann.github.io/Arduino-STK/html/classstk_1_1ArdI2SOut.html) class which is only available on the ESP32 microcontrollers! 
+I started the development for this project on a ESP32 and therefore, for the completeness sake I finally have to mention the [ArdI2SOut](https://pschatzmann.github.io/arduino-stk/html/classstk_1_1ArdI2SOut.html) class which is only available on the ESP32 microcontrollers! 
 
 ```
 #include "StkAll.h"
