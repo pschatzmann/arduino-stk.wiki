@@ -42,6 +42,6 @@ class MyFirstInstrument public Instrmnt  {
 
 ## Example
 
-An [example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stk/streams-stk_myinstrument-audiokit) can be found on Github
+An [example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-dsp/examples-stk/stk_myinstrument-audiokit) can be found on Github
 
 
